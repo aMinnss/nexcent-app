@@ -1,0 +1,13 @@
+@use './globals.scss' as globals;
+
+.container {
+    @include globals.container;
+    max-width: 1150px;
+    padding-block: 40px;
+    gap: 50px;
+}
+
+.textAlign {
+    text-align: left;
+    max-width: 600px;
+}

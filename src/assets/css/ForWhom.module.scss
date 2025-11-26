@@ -1,0 +1,36 @@
+@use './globals.scss' as globals;
+
+.container {
+    @include globals.container;
+    max-width: 1150px;
+    padding-bottom: 40px;
+}
+
+.text {
+    color: globals.$secondary-color;
+}
+
+.card {
+    max-width: 230px;
+    height: 210px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #ABBED133;
+    padding: 24px 36px;
+}
+
+.cardHeading {
+    font-size: 28px;
+    font-weight: 700;
+    color: globals.$secondary-color;
+    margin: 0px;
+}
+
+.widthHeader {
+    max-width: 542px;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.margin {
+    margin-block: 30px 0;
+}

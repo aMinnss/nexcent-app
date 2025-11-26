@@ -1,0 +1,48 @@
+.flexStart {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+}
+
+.flexBetween {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.secondaryColor {
+    color: #4D4D4D;;
+}
+
+.textGrey {
+    color: #717171;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+.textGrey--14 {
+    font-size: 14px;
+}
+
+.textGrey--500 {
+    font-weight: 500;
+    line-height: 24px;
+}
+
+.bgColor {
+    background-color: #F5F7FA;
+}
+
+.mb30 {
+    margin-bottom: 30px;
+}
+
+.mt30 {
+    margin-top: 30px;
+}
+
+.m0 {
+    margin: 0;
+}

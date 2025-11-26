@@ -1,0 +1,29 @@
+$primary-color: #4CAF4F;
+$secondary-color: #4D4D4D;
+
+
+@mixin container {
+  width: 80%;       // занимает 80% ширины экрана
+  max-width: 1200px; // чтобы не растягивалось слишком сильно на больших экранах
+  margin: 0 auto;    // центрирует контейнер
+  padding: 0 20px;   // внутренние отступы, чтобы текст не прилипал к краям на маленьких экранах
+}
+
+.btn {
+    padding: 14px 32px;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 16px;
+    background-color: $primary-color;
+    color: #FFFFFF;
+    cursor: pointer;
+    border: none;
+    margin-block: 30px;
+}
+
+.textHeading {
+    color: $secondary-color;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 44px;
+}

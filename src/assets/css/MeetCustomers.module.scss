@@ -1,0 +1,35 @@
+@use './globals.scss' as globals;
+
+.container {
+    @include globals.container;
+    max-width: 1150px;
+    padding-block: 20px;
+    gap: 50px;
+}
+
+.highlight {
+    color: globals.$primary-color;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.textAlign {
+    text-align: left;
+    max-width: 750px;
+}
+
+.imgGap {
+    display: flex;
+    gap: 35px;
+}
+
+.button {
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 20px;
+    color: globals.$primary-color;
+    background-color: #F5F7FA;
+    cursor: pointer;
+    border: none;
+    margin-block: 30px;
+}

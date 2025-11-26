@@ -1,0 +1,39 @@
+@use './globals.scss' as globals;
+
+.container {
+    @include globals.container;
+    background-color: #F5F7FA;
+}
+
+.headerNav {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+.link {
+    text-decoration: none;
+    color: #18191F;
+}
+
+.loginBtn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    background-color: #F5F7FA;
+    color: globals.$primary-color;
+    cursor: pointer;
+    border: none;
+}
+
+.signInBtn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    background-color: globals.$primary-color;
+    color: #FFFFFF;
+    cursor: pointer;
+    border: none;
+}

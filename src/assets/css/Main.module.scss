@@ -1,0 +1,20 @@
+@use './globals.scss' as globals;
+
+.container {
+    @include globals.container;
+    max-width: 1150px;
+    text-align: left;
+    padding-block: 96px;
+}
+
+.text {
+    max-width: 657px;
+    color: globals.$secondary-color;
+    font-size: 64px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.highlight {
+    color: globals.$primary-color;
+}

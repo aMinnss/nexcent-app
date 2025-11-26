@@ -1,0 +1,33 @@
+@use './globals.scss' as globals;
+
+.container {
+    @include globals.container;
+    max-width: 1150px;
+    padding-block: 60px;
+}
+
+.numbers {
+    color: globals.$secondary-color;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.text {
+    text-align: left;
+}
+
+.highlight {
+    color: globals.$primary-color;
+}
+
+.card{
+    display: flex;
+    gap: 80px;
+}
+
+.infoCard {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-right: 50px;
+}
